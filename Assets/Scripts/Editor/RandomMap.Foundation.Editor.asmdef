@@ -1,0 +1,7 @@
+{
+  "name": "RandomMap.Foundation.Editor",
+  "rootNamespace": "RandomMap.Editor",
+  "references": ["RandomMap.Foundation"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

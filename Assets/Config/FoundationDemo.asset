@@ -1,0 +1,368 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d35cc2383010d734aa27e00b41dae77f, type: 3}
+  m_Name: FoundationDemo
+  m_EditorClassIdentifier: 
+  Settings: {fileID: 11400000, guid: 6fa4b566b8229284d8f2ed355d4ca4e5, type: 2}
+  Recipe:
+    Terrain:
+      NoiseFrequency: 0.02
+      Octaves: 3
+      Lacunarity: 2
+      Persistence: 0.5
+    Caves:
+      NoiseFrequency: 0.06
+      Threshold: 0.15
+      Octaves: 4
+      Lacunarity: 2
+      Persistence: 0.5
+    Worms:
+      WormCount: 3
+      MinLength: 40
+      MaxLength: 100
+      MinRadius: 2
+      MaxRadius: 4
+      TurnRate: 0.7
+      DirectionNoiseScale: 0.03
+      SpawnCellSize: 64
+      SeedOffset: 3000
+      Octaves: 1
+      Lacunarity: 2
+      Persistence: 0.5
+    Smoothing:
+      Iterations: 3
+      BirthThreshold: 5
+      DeathThreshold: 4
+    Ores:
+      Layers:
+      - OreType: 12
+        Frequency: 0.07
+        Threshold: 0.35
+        MinDepth: -2147483648
+        MaxDepth: 2147483647
+        Octaves: 3
+        Lacunarity: 2
+        Persistence: 0.5
+        FeatureSalt: 103
+      - OreType: 10
+        Frequency: 0.06
+        Threshold: 0.4
+        MinDepth: -2147483648
+        MaxDepth: 2147483647
+        Octaves: 3
+        Lacunarity: 2
+        Persistence: 0.5
+        FeatureSalt: 101
+      - OreType: 11
+        Frequency: 0.05
+        Threshold: 0.45
+        MinDepth: -2147483648
+        MaxDepth: 2147483647
+        Octaves: 4
+        Lacunarity: 2
+        Persistence: 0.5
+        FeatureSalt: 102
+      - OreType: 13
+        Frequency: 0.04
+        Threshold: 0.52
+        MinDepth: -2147483648
+        MaxDepth: 2147483647
+        Octaves: 4
+        Lacunarity: 2
+        Persistence: 0.5
+        FeatureSalt: 104
+    Layout:
+      OceanWidth: 120
+      SpawnForestMinWidth: 1200
+      SpawnJitterRadius: 60
+      DungeonMinWidth: 200
+      DungeonMaxWidth: 400
+      DungeonEdgeMargin: 100
+      MaxRerolls: 8
+      MinPrimaryPerGap: 1
+      MaxPrimaryPerGap: 3
+      PrimaryConfigs:
+      - Biome: 10
+        MinWidth: 800
+        MaxWidth: 1400
+        Weight: 1
+        IsPrimary: 1
+        CanRepeat: 1
+        AllowedSecondaries: 0805
+        MaxSecondaryCount: 2
+        ForbiddenNeighbors: 02
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 
+        MaxPerWorld: 0
+        MinTemperature: 0
+        MaxTemperature: 0
+        MinHumidity: 0
+        MaxHumidity: 0
+        MinElevation: 0
+        MaxElevation: 0
+        MinCaveDepth: 0
+        MaxCaveDepth: 0
+        ActivationThreshold: 0
+        Priority: 0
+      - Biome: 2
+        MinWidth: 600
+        MaxWidth: 1200
+        Weight: 1
+        IsPrimary: 1
+        CanRepeat: 1
+        AllowedSecondaries: 09
+        MaxSecondaryCount: 1
+        ForbiddenNeighbors: 0a
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 
+        MaxPerWorld: 0
+        MinTemperature: 0
+        MaxTemperature: 0
+        MinHumidity: 0
+        MaxHumidity: 0
+        MinElevation: 0
+        MaxElevation: 0
+        MinCaveDepth: 0
+        MaxCaveDepth: 0
+        ActivationThreshold: 0
+        Priority: 0
+      - Biome: 7
+        MinWidth: 1000
+        MaxWidth: 1600
+        Weight: 0.9
+        IsPrimary: 1
+        CanRepeat: 0
+        AllowedSecondaries: 04
+        MaxSecondaryCount: 1
+        ForbiddenNeighbors: 
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 1
+        ParentBiomes: 
+        MaxPerWorld: 0
+        MinTemperature: 0
+        MaxTemperature: 0
+        MinHumidity: 0
+        MaxHumidity: 0
+        MinElevation: 0
+        MaxElevation: 0
+        MinCaveDepth: 0
+        MaxCaveDepth: 0
+        ActivationThreshold: 0
+        Priority: 0
+      - Biome: 11
+        MinWidth: 500
+        MaxWidth: 900
+        Weight: 0.6
+        IsPrimary: 1
+        CanRepeat: 1
+        AllowedSecondaries: 
+        MaxSecondaryCount: 2
+        ForbiddenNeighbors: 01
+        MinDistanceFromSpawn: 400
+        PreferNearDungeon: 1
+        AvoidDungeonSide: 0
+        ParentBiomes: 
+        MaxPerWorld: 0
+        MinTemperature: 0
+        MaxTemperature: 0
+        MinHumidity: 0
+        MaxHumidity: 0
+        MinElevation: 0
+        MaxElevation: 0
+        MinCaveDepth: 0
+        MaxCaveDepth: 0
+        ActivationThreshold: 0
+        Priority: 0
+      - Biome: 1
+        MinWidth: 1800
+        MaxWidth: 2600
+        Weight: 2
+        IsPrimary: 1
+        CanRepeat: 0
+        AllowedSecondaries: 0009
+        MaxSecondaryCount: 2
+        ForbiddenNeighbors: 
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 
+        MaxPerWorld: 0
+        MinTemperature: 0
+        MaxTemperature: 0
+        MinHumidity: 0
+        MaxHumidity: 0
+        MinElevation: 0
+        MaxElevation: 0
+        MinCaveDepth: 0
+        MaxCaveDepth: 0
+        ActivationThreshold: 0
+        Priority: 0
+      SecondaryConfigs:
+      - Biome: 0
+        MinWidth: 0
+        MaxWidth: 0
+        Weight: 2
+        IsPrimary: 0
+        CanRepeat: 0
+        AllowedSecondaries: 
+        MaxSecondaryCount: 0
+        ForbiddenNeighbors: 
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 01
+        MaxPerWorld: 3
+        MinTemperature: 0.1
+        MaxTemperature: 0.9
+        MinHumidity: 0.25
+        MaxHumidity: 0.75
+        MinElevation: 0.35
+        MaxElevation: 0.65
+        MinCaveDepth: 0
+        MaxCaveDepth: 0.1
+        ActivationThreshold: 0.3
+        Priority: 1
+      - Biome: 9
+        MinWidth: 0
+        MaxWidth: 0
+        Weight: 1
+        IsPrimary: 0
+        CanRepeat: 0
+        AllowedSecondaries: 
+        MaxSecondaryCount: 0
+        ForbiddenNeighbors: 
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 0102
+        MaxPerWorld: 2
+        MinTemperature: 0.55
+        MaxTemperature: 0.9
+        MinHumidity: 0.05
+        MaxHumidity: 0.4
+        MinElevation: 0.35
+        MaxElevation: 0.65
+        MinCaveDepth: 0
+        MaxCaveDepth: 0.1
+        ActivationThreshold: 0.35
+        Priority: 2
+      - Biome: 8
+        MinWidth: 0
+        MaxWidth: 0
+        Weight: 1
+        IsPrimary: 0
+        CanRepeat: 0
+        AllowedSecondaries: 
+        MaxSecondaryCount: 0
+        ForbiddenNeighbors: 
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 0a
+        MaxPerWorld: 2
+        MinTemperature: 0.05
+        MaxTemperature: 0.45
+        MinHumidity: 0.3
+        MaxHumidity: 0.65
+        MinElevation: 0.35
+        MaxElevation: 0.65
+        MinCaveDepth: 0
+        MaxCaveDepth: 0.1
+        ActivationThreshold: 0.3
+        Priority: 1
+      - Biome: 5
+        MinWidth: 0
+        MaxWidth: 0
+        Weight: 0.8
+        IsPrimary: 0
+        CanRepeat: 0
+        AllowedSecondaries: 
+        MaxSecondaryCount: 0
+        ForbiddenNeighbors: 
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 0a
+        MaxPerWorld: 1
+        MinTemperature: 0
+        MaxTemperature: 0.3
+        MinHumidity: 0.05
+        MaxHumidity: 0.5
+        MinElevation: 0.5
+        MaxElevation: 0.85
+        MinCaveDepth: 0
+        MaxCaveDepth: 0.1
+        ActivationThreshold: 0.4
+        Priority: 2
+      - Biome: 4
+        MinWidth: 0
+        MaxWidth: 0
+        Weight: 1
+        IsPrimary: 0
+        CanRepeat: 0
+        AllowedSecondaries: 
+        MaxSecondaryCount: 0
+        ForbiddenNeighbors: 
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 07
+        MaxPerWorld: 1
+        MinTemperature: 0.4
+        MaxTemperature: 0.75
+        MinHumidity: 0.6
+        MaxHumidity: 1
+        MinElevation: 0.2
+        MaxElevation: 0.5
+        MinCaveDepth: 0
+        MaxCaveDepth: 0.15
+        ActivationThreshold: 0.35
+        Priority: 2
+      - Biome: 12
+        MinWidth: 0
+        MaxWidth: 0
+        Weight: 0.5
+        IsPrimary: 0
+        CanRepeat: 0
+        AllowedSecondaries: 
+        MaxSecondaryCount: 0
+        ForbiddenNeighbors: 
+        MinDistanceFromSpawn: 0
+        PreferNearDungeon: 0
+        AvoidDungeonSide: 0
+        ParentBiomes: 0107
+        MaxPerWorld: 2
+        MinTemperature: 0.2
+        MaxTemperature: 0.7
+        MinHumidity: 0.5
+        MaxHumidity: 1
+        MinElevation: 0.05
+        MaxElevation: 0.4
+        MinCaveDepth: 0.2
+        MaxCaveDepth: 0.9
+        ActivationThreshold: 0.55
+        Priority: 3
+    EnableCaves: 1
+    EnableWorms: 1
+    EnableSmoothing: 1
+    EnableOres: 1
+    EnableGrass: 1
+  Templates: {fileID: 11400000, guid: 1aaec296c432c644babaa1d48fa8e1ec, type: 2}
+  IncludeBuiltinSamples: 0
+  LoadRadius: 3
+  ActiveRadius: 2
+  GenerationsPerFrame: 2

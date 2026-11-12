@@ -1,0 +1,338 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c3dcd3ec276a13408485a241354744b, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: 
+  Blocks:
+  - Type: 1
+    Id: block.stone
+    Sprite: {fileID: 21300000, guid: c892c243311d703408e432b9fe2c0710, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 2
+    Id: block.dirt
+    Sprite: {fileID: 21300000, guid: c9fedfca0c298b84ebd0b20a055a8728, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 3
+    Id: block.grass
+    Sprite: {fileID: 21300000, guid: 5598199d4985f054a81005adefd911d4, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 4
+    Id: block.sand
+    Sprite: {fileID: 21300000, guid: b57e4534642889f47a06b1b1c32129a0, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 5
+    Id: block.clay
+    Sprite: {fileID: 21300000, guid: 2913ffc01dc676348bf95ad8a39be571, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 6
+    Id: block.snow
+    Sprite: {fileID: 21300000, guid: 19234ace274fb564897a7d44a4e4790a, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 7
+    Id: block.ice
+    Sprite: {fileID: 21300000, guid: ac871af0edef9e34bb5f7c1de0add7c3, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 8
+    Id: block.gravel
+    Sprite: {fileID: 21300000, guid: 27a06a9344db7d244bb8be248315758a, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 10
+    Id: block.ironore
+    Sprite: {fileID: 21300000, guid: e6bbe36404f80034586989790c611b41, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 11
+    Id: block.copperore
+    Sprite: {fileID: 21300000, guid: 7c357e7580376104ba0627cdd4bf1c5f, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 12
+    Id: block.coalore
+    Sprite: {fileID: 21300000, guid: 09107b9aa1a6edc4f8018d2a52934a7e, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 13
+    Id: block.goldore
+    Sprite: {fileID: 21300000, guid: 46400b0f32fad374ca12653dd2942d00, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 14
+    Id: block.diamondore
+    Sprite: {fileID: 21300000, guid: 3221773bc6f7d304d98f448fd97ff2c3, type: 3}
+    Solid: 1
+    Category: "\u5730\u5F62"
+  - Type: 20
+    Id: block.wood
+    Sprite: {fileID: 21300000, guid: 8c5bacb5b6934a747a9dd5d68be33855, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 21
+    Id: block.planks
+    Sprite: {fileID: 21300000, guid: 1639ab21b970372418d8eec6a0872cfc, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 22
+    Id: block.brick
+    Sprite: {fileID: 21300000, guid: e7eddcce66f273f47ae4ecbe78d97f94, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 23
+    Id: block.stonebrick
+    Sprite: {fileID: 21300000, guid: 732f516f02f531f41b70e2f4a25d15fc, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 24
+    Id: block.glass
+    Sprite: {fileID: 21300000, guid: 1e1c4dd9638b9c043a20c0af77c8627c, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 30
+    Id: block.grassplant
+    Sprite: {fileID: 21300000, guid: 5486d313095276f49be1d0539ac41381, type: 3}
+    Solid: 0
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 31
+    Id: block.flowerred
+    Sprite: {fileID: 21300000, guid: 8dea95aabf31db44eb1738458caf3a99, type: 3}
+    Solid: 0
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 32
+    Id: block.flowerblue
+    Sprite: {fileID: 21300000, guid: 03ac075eeaf653449a90394c0f13a4c4, type: 3}
+    Solid: 0
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 33
+    Id: block.bush
+    Sprite: {fileID: 21300000, guid: 9ccc5d30657c81649948925e0002af6e, type: 3}
+    Solid: 0
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 34
+    Id: block.treetrunk
+    Sprite: {fileID: 21300000, guid: abd1789b80a6e644bb0abbb6dd70bd03, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 35
+    Id: block.treeleaves
+    Sprite: {fileID: 21300000, guid: 4e1f1697629585443852147442582a9d, type: 3}
+    Solid: 0
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 36
+    Id: block.cactus
+    Sprite: {fileID: 21300000, guid: 24ac770c03ae48d49b67f065381b85cc, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 40
+    Id: block.craftingtable
+    Sprite: {fileID: 21300000, guid: 5e99f8beeba26f04ea563e283f9fbdc5, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 41
+    Id: block.furnace
+    Sprite: {fileID: 21300000, guid: b5cababa40496584f9d6322d0b72d863, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 42
+    Id: block.chest
+    Sprite: {fileID: 21300000, guid: ca8f1d56ab714284d881abff88de20b0, type: 3}
+    Solid: 1
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 43
+    Id: block.door
+    Sprite: {fileID: 21300000, guid: 3a26d12a2e448ad408a80d621ffffb54, type: 3}
+    Solid: 0
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  - Type: 44
+    Id: block.torch
+    Sprite: {fileID: 21300000, guid: 1d468cda3f99c9e49a1fd7a27e7e0a92, type: 3}
+    Solid: 0
+    Category: "\u5EFA\u7B51\u4E0E\u7269\u4EF6\u5360\u4F4D"
+  Walls:
+  - Type: 1
+    Id: wall.stonewall
+    Sprite: {fileID: 21300000, guid: a04d459d57258d8469e6b44f2fbe05e3, type: 3}
+  - Type: 2
+    Id: wall.woodwall
+    Sprite: {fileID: 21300000, guid: 39ba7326e83213f42841124f6cb4f973, type: 3}
+  - Type: 3
+    Id: wall.brickwall
+    Sprite: {fileID: 21300000, guid: c783bc1e2403e0144bca54f5de7e32d9, type: 3}
+  - Type: 4
+    Id: wall.plankswall
+    Sprite: {fileID: 21300000, guid: 053d93af713bae74ebc8041cceaf3a5f, type: 3}
+  - Type: 5
+    Id: wall.glasswall
+    Sprite: {fileID: 21300000, guid: 88a84f12045ce7f4d83c78031681ddbd, type: 3}
+  - Type: 6
+    Id: wall.dirtwall
+    Sprite: {fileID: 21300000, guid: 9cd41b2834cbf2746bc253b2da410321, type: 3}
+  - Type: 10
+    Id: wall.ironwall
+    Sprite: {fileID: 21300000, guid: 38636b1e3bec7754fad22a916d5c3690, type: 3}
+  - Type: 11
+    Id: wall.copperwall
+    Sprite: {fileID: 21300000, guid: 2ace6f777d02e5740b2df8a533cac00f, type: 3}
+  - Type: 12
+    Id: wall.coalwall
+    Sprite: {fileID: 21300000, guid: 0f10cb179ef996649a527d3ffd7e81aa, type: 3}
+  - Type: 13
+    Id: wall.goldwall
+    Sprite: {fileID: 21300000, guid: 783a190f962fcb44e98f99f311471862, type: 3}
+  - Type: 20
+    Id: wall.fence
+    Sprite: {fileID: 21300000, guid: 5496d7e8b69b0ef4cb5f894c8f88aa21, type: 3}
+  Objects:
+  - Id: object.roof
+    DisplayName: "\u5C16\u9876"
+    Kind: 0
+    Sprite: {fileID: 21300000, guid: 505313a1ed1e2784983dc3dcf9b8b84d, type: 3}
+    AlternateSprite: {fileID: 0}
+    Prefab: {fileID: 0}
+    Size: {x: 6, y: 3}
+    Pivot: {x: 0.5, y: 0}
+    Collision: 2
+    Polygon:
+    - {x: -3, y: 0}
+    - {x: 3, y: 0}
+    - {x: 0, y: 3}
+    Support: 0
+    OnSupportLost: 0
+    Destructible: 1
+    SortingOrder: 10
+    InitialItems: []
+    Loot: []
+    LootRolls: 0
+    SpawnCooldown: 30
+    TrianglePlaceholder: 1
+  - Id: object.door
+    DisplayName: "\u6728\u95E8"
+    Kind: 1
+    Sprite: {fileID: 21300000, guid: cb8e685bfbafa2241937a447c4210a84, type: 3}
+    AlternateSprite: {fileID: 0}
+    Prefab: {fileID: 0}
+    Size: {x: 1, y: 3}
+    Pivot: {x: 0.5, y: 0}
+    Collision: 1
+    Polygon: []
+    Support: 1
+    OnSupportLost: 0
+    Destructible: 1
+    SortingOrder: 10
+    InitialItems: []
+    Loot: []
+    LootRolls: 0
+    SpawnCooldown: 30
+    TrianglePlaceholder: 0
+  - Id: object.chest
+    DisplayName: "\u5B9D\u7BB1"
+    Kind: 2
+    Sprite: {fileID: 21300000, guid: 8dc28ff5759dd7e4ebb02c3737a898c4, type: 3}
+    AlternateSprite: {fileID: 0}
+    Prefab: {fileID: 0}
+    Size: {x: 2, y: 1}
+    Pivot: {x: 0.5, y: 0}
+    Collision: 0
+    Polygon: []
+    Support: 1
+    OnSupportLost: 0
+    Destructible: 1
+    SortingOrder: 10
+    InitialItems:
+    - placeholder.coin
+    - placeholder.potion
+    Loot: []
+    LootRolls: 0
+    SpawnCooldown: 30
+    TrianglePlaceholder: 0
+  - Id: object.table
+    DisplayName: "\u684C\u5B50"
+    Kind: 3
+    Sprite: {fileID: 21300000, guid: 7674dd3c1129e684cae2e821c03eeae1, type: 3}
+    AlternateSprite: {fileID: 0}
+    Prefab: {fileID: 0}
+    Size: {x: 3, y: 2}
+    Pivot: {x: 0.5, y: 0}
+    Collision: 1
+    Polygon: []
+    Support: 1
+    OnSupportLost: 0
+    Destructible: 1
+    SortingOrder: 10
+    InitialItems: []
+    Loot: []
+    LootRolls: 0
+    SpawnCooldown: 30
+    TrianglePlaceholder: 0
+  - Id: object.vase
+    DisplayName: "\u82B1\u74F6"
+    Kind: 0
+    Sprite: {fileID: 21300000, guid: 25c159a7ff0b1d141b8428614b4263d5, type: 3}
+    AlternateSprite: {fileID: 0}
+    Prefab: {fileID: 0}
+    Size: {x: 1, y: 1}
+    Pivot: {x: 0.5, y: 0}
+    Collision: 0
+    Polygon: []
+    Support: 0
+    OnSupportLost: 0
+    Destructible: 1
+    SortingOrder: 10
+    InitialItems: []
+    Loot: []
+    LootRolls: 0
+    SpawnCooldown: 30
+    TrianglePlaceholder: 0
+  - Id: object.enemy
+    DisplayName: "\u654C\u4EBA\u51FA\u751F\u70B9"
+    Kind: 4
+    Sprite: {fileID: 21300000, guid: 61f097474ff328c4f94407a592d7d7a3, type: 3}
+    AlternateSprite: {fileID: 0}
+    Prefab: {fileID: 0}
+    Size: {x: 1, y: 2}
+    Pivot: {x: 0.5, y: 0}
+    Collision: 0
+    Polygon: []
+    Support: 1
+    OnSupportLost: 0
+    Destructible: 1
+    SortingOrder: 10
+    InitialItems: []
+    Loot: []
+    LootRolls: 0
+    SpawnCooldown: 30
+    TrianglePlaceholder: 0
+  - Id: object.boss
+    DisplayName: "Boss \u51FA\u751F\u70B9"
+    Kind: 5
+    Sprite: {fileID: 21300000, guid: 5957157056dffe3449e545c2a9266663, type: 3}
+    AlternateSprite: {fileID: 0}
+    Prefab: {fileID: 0}
+    Size: {x: 4, y: 5}
+    Pivot: {x: 0.5, y: 0}
+    Collision: 0
+    Polygon: []
+    Support: 1
+    OnSupportLost: 0
+    Destructible: 1
+    SortingOrder: 10
+    InitialItems: []
+    Loot: []
+    LootRolls: 0
+    SpawnCooldown: 30
+    TrianglePlaceholder: 0
